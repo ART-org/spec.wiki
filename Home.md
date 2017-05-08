@@ -21,3 +21,19 @@ With a single representation of the code, we can have different runtimes that ru
 
 Apart from the amount of rewrite we have between programming languages, they is also an enormous amount of rewrite within the same language and runtime. There could be a lot of reasons why that hapoens, including cloaed networks, human tendencies, the complexity of creqting a shareable lubrary, maintanence and more. But we can help solve those issues with corrent building blocks which are modular to the smallest of pieces withouts incurring any unnecessary dependencjes that might prevent us from using a piece of existing code. That would mean the abstract form of the code shoyld separate the dependencies from the logic of the code (even to the extreme) so that a piece of code woyld be reuseable in different scenarios without hacking or extreme effort from the consuming side. 
 
+### Paradigms
+
+This part dives more into specific coding styles and paradigms, but I believe even this can be consolidated using a good enough abstraction over all coding paradigms (at least the ones that I know of). When it comes to programming paradigms, there are two major ones that I'm aware of _Functional Programming_ and _Object Oriented Programming_. Of course there also other paradigms like _Aspect Oriented Programming_ etc. By having a single abstract form of the code, and only different ways to show it (possibly using some metadata that is relevant to design time and not run time), we can still keep the different paradigms, all existing on the same basic concepts. By having that, we can still program using different paradigms but reuse same pieces of code in other paradigms (that could just ignore the metadata relevant for other paradigms).
+
+### Metadata
+
+The last section touches on a subject that makes this idea extendible in many ways. In order to achieve certain features in design-time we may need to add more data on our abstract form of the code. This creates a basic separation between the data that is persisted and used by the runtime (which should be as clean as possible) to the data that is used by the development environment used by the developer. Compilers today already do that for us in some way. They remove comments (the most apparent form of metadata), optimize our code, remove syntactic sugar and more. We still have metadata spread in our code, and it is often removed by tools that we use to `make` our code (reference intended). By standardizing the way metadata is saved and accesses, tools (from IDEs to CLI tools) can access the metadata to perform complex design-time operations. Ecosystems can grow around a certain type of metadata without interfering with other metadata on the same piece of code, and of course all that wouldn't matter at all of the runtime, which has no need for the metadata (the metadata is defined as design-time data, if there is need for something from the metadata into the runtime, that could be created by relevant tools).
+
+### Packaging and Modularity
+
+_add section about not using files as a way to package symbols_
+
+
+### Version Control
+
+_add section about version control meant for code and not for files_
