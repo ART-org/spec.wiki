@@ -2,6 +2,10 @@
 
 Definition of the ART spec
 
+## ideas to expand
+[] https://www.sweetjs.org/
+[] Versioning
+
 ## Points
 
 ### Separating code UI from representation
